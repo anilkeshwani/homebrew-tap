@@ -16,12 +16,16 @@ cask "tessera" do
     strategy :github_latest
   end
 
+  depends_on :macos
+
   app "Tessera.app"
 
-  # Tessera is not notarized, so macOS would refuse the quarantined copy.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Tessera.app"]
+  # Tessera is not notarized, so macOS would refuse a quarantined copy.
+  preflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-dr", "com.apple.quarantine", "Tessera.app"],
+        chdir:          ".",
+        writable_paths: ["Tessera.app"]
   end
 
   zap trash: [
