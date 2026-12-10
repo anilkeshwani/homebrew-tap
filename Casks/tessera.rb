@@ -5,8 +5,7 @@ cask "tessera" do
   sha256 arm:   "2192f0da08dd35eda2e6fdabd0b314679c023faf9319599d705584716994a316",
          intel: "991e297e811fa1fdbeccf0e9e7dfc7aacd6a59fc877c8bcd39f21748f00edd26"
 
-  url "https://github.com/anilkeshwani/tessera/releases/download/v#{version}/Tessera-#{version}-#{arch}.dmg",
-      verified: "github.com/anilkeshwani/tessera/"
+  url "https://github.com/anilkeshwani/tessera/releases/download/v#{version}/Tessera-#{version}-#{arch}.dmg"
   name "Tessera"
   desc "Notes app for folders of Markdown files"
   homepage "https://keshwani.io/projects/tessera/"
