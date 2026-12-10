@@ -1,9 +1,9 @@
 cask "tessera" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.5.0"
-  sha256 arm:   "9c668eb127fe0e29c8daf86ba0f82f8ab3ec58e3da88168d6ebb631d32c48fce",
-         intel: "569bf04bc56d1c97897d58d7acd919ea336790e52cdc335b36f38b3d880d0dbc"
+  version "0.6.0"
+  sha256 arm:   "2192f0da08dd35eda2e6fdabd0b314679c023faf9319599d705584716994a316",
+         intel: "991e297e811fa1fdbeccf0e9e7dfc7aacd6a59fc877c8bcd39f21748f00edd26"
 
   url "https://github.com/anilkeshwani/tessera/releases/download/v#{version}/Tessera-#{version}-#{arch}.dmg",
       verified: "github.com/anilkeshwani/tessera/"
